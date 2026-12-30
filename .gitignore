@@ -1,0 +1,5 @@
+# Scan reports & temporary artifacts
+*.html
+*.xml
+*.json
+*.log
